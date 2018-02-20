@@ -2,7 +2,7 @@
 
 Here we will document the current state and purpose of the ColorShift plugin for Cura.
 
-* [Project Scope](Project-Scope)
+* [Project Overview](Project-Overview)
 
 ## Cura
 [Cura](https://ultimaker.com/en/products/ultimaker-cura-software) is a 3rd party slicing software created and maintained by the folks over at [Ultimaker](https://ultimaker.com/). This software is provided for free and can be used to generate [.gcode](https://en.wikipedia.org/wiki/G-code) files for use with your [M3D ProMega 3D Printer](https://store.printm3d.com/pages/promega).
