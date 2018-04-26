@@ -1,6 +1,6 @@
-# Welcome to the ColorShift wiki!
+# Welcome to the MELT wiki!
 
-Here we will document the current state and purpose of the ColorShift plugin for Cura.
+Here we will document the current state and purpose of the MELT plugin for Cura.
 
 * [Project Overview](Project-Overview)
 
@@ -10,5 +10,5 @@ Here we will document the current state and purpose of the ColorShift plugin for
 ## M3D
 [M3D](http://printm3d.com/) is one of the leading manufacturers of consumer 3D printers and filaments in the world. M3D is the company that produces the [M3D ProMega 3D Printer](https://store.printm3d.com/pages/promega).
 
-## ColorShift
-[ColorShift](https://github.com/gargansa/ColorShift) is a plugin that adds support for some of the new / advanced features of the [M3D ProMega 3D Printer](https://store.printm3d.com/pages/promega).
+## MELT
+[MELT](https://github.com/gargansa/MELT) is a plugin that adds support for some of the new / advanced features of the [M3D ProMega 3D Printer](https://store.printm3d.com/pages/promega).
